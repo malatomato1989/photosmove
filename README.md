@@ -16,7 +16,7 @@ PhotosMove is a **one-click** photo & video migration tool: move 1,600+ photos &
   <img src="store/demo-preview.gif" width="720" alt="PhotosMove demo preview">
 </p>
 
-▶️ [Watch the full demo video (36s, MP4)](store/demo.mp4)
+▶️ [Watch the full demo video (57s, MP4)](store/demo.mp4)
 
 ## Why PhotosMove?
 
@@ -41,25 +41,25 @@ Phone runs an HTTP server (Go + Android foreground service) and advertises `pm.l
 **On the phone** — start the server with one tap:
 
 <p align="center">
-  <img src="store/screenshots/04-app-running-en.png?v=4" alt="App running on phone" height="520">
+  <img src="store/screenshots/00c-phone-pin.png" alt="App running on phone" width="720">
 </p>
 
 **In the browser** — connect and enter the PIN:
 
 <p align="center">
-  <img src="store/screenshots/02-web-pin-en.png?v=4" alt="PIN auth" height="430">
+  <img src="store/screenshots/02-connect-pin.png" alt="PIN auth" width="720">
 </p>
 
 **Download** — one streaming ZIP via browser native download:
 
 <p align="center">
-  <img src="store/screenshots/04-web-download-en.png?v=4" alt="Downloading" height="430">
+  <img src="store/screenshots/03-albums-canva.png" alt="Downloading" width="720">
 </p>
 
 **Verify** — SHA-256 integrity check, runs locally in the browser:
 
 <p align="center">
-  <img src="store/screenshots/05-web-verify-en.png?v=4" alt="Integrity check" height="430">
+  <img src="store/screenshots/08-verify-result.png" alt="Integrity check" width="720">
 </p>
 
 ## Compared to alternatives

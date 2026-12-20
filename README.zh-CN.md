@@ -16,7 +16,7 @@ PhotosMove 是一个**一键**照片和视频迁移工具：一次操作把 1,60
   <img src="store/demo-preview.gif" width="720" alt="PhotosMove 演示预览">
 </p>
 
-▶️ [观看完整演示视频（36 秒，MP4）](store/demo.mp4)
+▶️ [观看完整演示视频（57 秒，MP4）](store/demo.mp4)
 
 ## 为什么选 PhotosMove？
 
@@ -41,25 +41,25 @@ PhotosMove 是一个**一键**照片和视频迁移工具：一次操作把 1,60
 **手机端** —— 一键启动服务：
 
 <p align="center">
-  <img src="store/screenshots/01-main-running-zh.png?v=4" alt="App 运行" height="520">
+  <img src="store/screenshots/00c-phone-pin.png" alt="App 运行" width="720">
 </p>
 
 **浏览器端** —— 连接并输入 PIN：
 
 <p align="center">
-  <img src="store/screenshots/02-web-pin-zh.png?v=4" alt="PIN 验证" height="430">
+  <img src="store/screenshots/02-connect-pin.png" alt="PIN 验证" width="720">
 </p>
 
 **下载** —— 单个流式 ZIP 浏览器原生下载：
 
 <p align="center">
-  <img src="store/screenshots/04-web-download-zh.png?v=4" alt="下载中" height="430">
+  <img src="store/screenshots/03-albums-canva.png" alt="下载中" width="720">
 </p>
 
 **校验** —— SHA-256 完整性校验，浏览器本地运行：
 
 <p align="center">
-  <img src="store/screenshots/05-web-verify-zh.png?v=4" alt="校验结果" height="430">
+  <img src="store/screenshots/08-verify-result.png" alt="校验结果" width="720">
 </p>
 
 ## 与同类工具对比
